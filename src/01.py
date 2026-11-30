@@ -1,4 +1,4 @@
-#Advent of Code 2026 Day 01
+#Advent of Code 2020 Day 01
 
 from tools import files
 import time
